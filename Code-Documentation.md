@@ -1,1 +1,1 @@
-Welcome to the Xylem_Internship wiki!
+The necessary inputs in order to run this macro are the following, in order: pump model, pump type, tested speed, flow curve equation, efficiency curve equation, max efficiency, if 120% BEP flow is possible, and the BEP flow in GPM.
